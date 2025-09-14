@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Smart Task Tracker</title>
+</head>
+<body>
+    
+    <section class="task-board">
+        <div class="task-item">
+            <div class="container task-bar">
+                <h2>Smart Task Tracker</h2>
+                <div class="row">
+                    <div class="col-4">
+                        <div class="task-input">
+                            <h3>Add Task / Habit</h3>
+                            <form action="" method="">
+                                <label>Title</label>
+                                <input type="text" id="title" placeholder="Enter title of task (eg. Morning Excercise)">
+                                <label>Discription</label>
+                                <textarea placeholder="Enter the description of your task (optional)" id="Discription"></textarea>
+                                <label>Category</label>
+                                <input type="text" id="category" placeholder="Enter Category (eg.study)">
+                                <label>Due Date</label>
+                                <input type="date" id="date">
+                                <label>Status</label>
+                                <select id="status">
+                                    <option>Pending</option>
+                                    <option>Completed</option>
+                                </select>
+                                <button type="submit" class="btn">Add Task</button>  
+                            </form>
+                        </div>
+                    </div>
+                    <div class="col-8">
+                        <div class="row task-dashboard">
+                            <h3>Dashboard</h3>
+                            <div class="col-3">
+                                <div class="dashboard-item">
+                                    <h4>Total Task</h4>
+                                    <p id="total-task">3</p>
+                                </div>
+                            </div>
+                            <div class="col-3">
+                                <div class="dashboard-item">
+                                    <h4>Completed</h4>
+                                    <p id="completed-task">3</p>
+                                </div>
+                            </div>
+                            <div class="col-3">
+                                <div class="dashboard-item">
+                                    <h4>Pending</h4>
+                                    <p id="pending-task">3</p>
+                                </div>
+                            </div>
+                            <div class="col-3">
+                                <div class="dashboard-item">
+                                    <h4>Overdue</h4>
+                                    <p id="overdue-task">3</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row task-list">
+                            <h3>Task List</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
